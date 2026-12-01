@@ -1,0 +1,70 @@
+/**
+ * Definition for singly-linked list.
+ * struct ListNode {
+ *     int val;
+ *     ListNode *next;
+ *     ListNode() : val(0), next(nullptr) {}
+ *     ListNode(int x) : val(x), next(nullptr) {}
+ *     ListNode(int x, ListNode *next) : val(x), next(next) {}
+ * };
+ */
+class Solution {
+public:
+    ListNode* mergeKLists(vector<ListNode*>& lists) {
+
+        vector<int> nums;
+
+        for( int i = 0 ; i < lists.size() ; i++ ){
+
+            ListNode* temp = lists[i];
+
+            while( temp != NULL ){
+
+                nums.push_back( temp->val );
+
+                temp = temp->next;
+            }
+        }
+
+        if( nums.size() == 0 ){
+
+            return NULL;
+        }
+
+        sort( nums.begin() , nums.end() );
+
+       
+
+        ListNode* head = new ListNode( nums[0] );
+
+         ListNode* temp1 = head;
+
+
+
+       
+
+        for( int j = 1 ; j < nums.size() ; j++ ){
+
+            
+
+            ListNode* newNode = new ListNode(nums[j]);
+
+           
+
+            temp1->next = newNode;
+
+           
+
+            temp1 = newNode;
+
+            
+
+
+
+
+        }
+
+        return head;
+        
+    }
+};

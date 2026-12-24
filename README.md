@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/prakharagarwal-07/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/prakharagarwal-07/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0282-expression-add-operators](https://github.com/prakharagarwal-07/leetcode-solutions/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/prakharagarwal-07/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/prakharagarwal-07/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/prakharagarwal-07/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/prakharagarwal-07/leetcode-solutions/tree/master/1201-ugly-number-iii) |
@@ -632,4 +633,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/prakharagarwal-07/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/prakharagarwal-07/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

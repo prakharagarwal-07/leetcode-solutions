@@ -2,25 +2,7 @@ class Solution {
 public:
     vector<int> rearrangeArray(vector<int>& nums, long long k) {
 
-        unordered_map< int, int > freq;
-
-        for( int k = 0 ; k < nums.size() ; k++ ){
-
-            freq[nums[k]]++;
-        }
-
-        if( freq.size() == 1  ){
-
-            if( k % nums[0] == 0 && freq[nums[0]] >= k/nums[0] ){
-
-                return {};
-            }
-
-          
-        }
-
-         
-
+       
         
 
         long long sum = 0;
@@ -37,6 +19,14 @@ public:
 
 
         sort( nums.begin() , nums.end() );
+
+        if( nums[0] == nums[nums.size()-1] ){
+
+            if( k % nums[0] == 0 && nums.size() >= k/nums[0] ){
+
+                return{};
+            }
+        }
 
         int end = nums.size()-1;
 

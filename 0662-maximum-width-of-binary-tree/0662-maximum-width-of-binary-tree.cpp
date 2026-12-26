@@ -13,7 +13,7 @@ class Solution {
 public:
     int widthOfBinaryTree(TreeNode* root) {
 
-        queue<pair< TreeNode* , int >> q;
+        queue<pair< TreeNode* , unsigned long long  >> q;
         q.push( { root , 0 } );
 
         unsigned long long maxWidth = 0;

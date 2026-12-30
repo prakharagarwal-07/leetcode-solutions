@@ -14,17 +14,11 @@ public:
 
         }
 
-        for( auto x : freq ){
-
-            if( freq[x.first] == 1 ){
-
-                freq[x.first] = -1;
-            }
-        }
+       
 
         for( int j = 0 ; j < arr.size() ; j++ ){
 
-            if( freq[arr[j]] == -1  ){
+            if( freq[arr[j]] == 1  ){
 
                 if( count == k ){
 
